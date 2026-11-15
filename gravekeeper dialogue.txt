@@ -1611,6 +1611,25 @@ statements=Don't hold back. I'd rather lose than win...<p> but I can't just roll
 nextNodeID=nextNodeID=shana_gravekeeper_yokaze_intro_startfightb;
 
 --------------------------------------------------Gatemaster Magnus intro
+[FormulaGlobal] ID=shana_magnusispresentanddead;
+formula=swapTargetID:shana_gatemaster_boss_ari_gravekeeper_city_church_interior_:m:incapped;
+
+[FormulaGlobal] ID=shana_magnusisnotpresent;
+formula=1 - actor:shana_gatemaster_boss_ari_gravekeeper_city_church_interior_;
+
+[DialogNode] ID=shana_gravekeeper_magnus_intro_noticedbyothers;
+nextNodeID=shana_gravekeeper_magnus_intro_combat_start_noticedbyothersandbossdead;
+nextNodeID_fReq=d:shana_magnusispresentanddead+d:shana_magnusisnotpresent;
+nextNodeID=shana_gravekeeper_magnus_intro_noticedbyotherstransfertomagnus;
+
+[DialogNode] ID=shana_gravekeeper_magnus_intro_combat_start_noticedbyothersandbossdead;
+specialEffect=setGlobalVar,shana_gravekeeper_magnus_already_triggered,1;
+specialEffect=enterCombat,@X26,@Y20,99; --todo change this if it behaves weird
+
+[DialogNode] ID=shana_gravekeeper_magnus_intro_noticedbyotherstransfertomagnus;
+specialEffect=pointCameraAt,false,false,@X26,@Y28,delay;
+specialEffect=talk,shana_gatemaster_boss_ari_gravekeeper_city_church_interior_,shana_gravekeeper_magnus_intro_handler,false,false;
+
 [DialogNode] ID=shana_gravekeeper_magnus_intro_handler;
 nextNodeID=shana_gravekeeper_magnus_introb;
 nextNodeID_fReq=g:shana_gravekeeper_magnus_already_triggered;
@@ -1619,12 +1638,14 @@ nextNodeID_fReq=gIs:playerFaction:seartial;
 nextNodeID=shana_gravekeeper_magnus_intro_normal;
 nextNodeID_fReq=gIsNot:playerFaction:seartial;
 
-[DialogNode] ID=shana_gravekeeper_magnus_intro_playerIsSearth;
+[DialogNode] ID=shana_gravekeeper_magnus_introb;
+speakerOverride=shana_gatemaster_boss_ari_gravekeeper_city_church_interior_;
 animations=stern;
 statements=You're rather persistent, aren't you?;
 nextNodeID=shana_gravekeeper_magnus_intro_combat_start_immediate;
 
 [DialogNode] ID=shana_gravekeeper_magnus_intro_playerIsSearth;
+speakerOverride=shana_gatemaster_boss_ari_gravekeeper_city_church_interior_;
 animations=stern;
 animations=angry;
 statements=So, it seems the dogs of Seartial have clawed their way inland.;
@@ -1637,7 +1658,7 @@ animations=;
 statements=Greetings. Not many make it this far in.;
 
 [DialogOption] text=Are you being controlled too?;
-animation=sigh;
+animation=concern;
 formulaReq=1-g:shana_magnus_asked_if_controlled;
 nodeToConnectTo=shana_gravekeeper_magnus_intro_controlled;
 --shana_magnus_asked_if_controlled
@@ -1964,7 +1985,7 @@ nextNodeID=shana_gravekeeper_magnus_intro_combat_start;
 
 [DialogNode] ID=shana_gravekeeper_magnus_intro_dont_speak;
 animations=meh;
-animations=stern;
+animations=meh;
 statements=I'm not undead, though. Not exactly...;
 statements=Well, it doesn't matter.;
 nextNodeID=shana_gravekeeper_magnus_intro_combat_start;
@@ -1975,8 +1996,7 @@ animations=stern;
 animations=stern;
 statements=I have had years to transform this cathedral to my liking.;
 statements=Allow me to show you the fruits of my labour.;
-specialEffect=setGlobalVar,shana_gravekeeper_magnus_already_triggered,1;
-specialEffect=enterCombat,@X26,@Y20,99,shana_gatemaster_boss_ari_gravekeeper_city_church_interior_; --todo change this if it behaves weird
+nextNodeID=shana_gravekeeper_magnus_intro_combat_start_immediate;
 
 [DialogNode] ID=shana_gravekeeper_magnus_intro_combat_start_immediate;
 specialEffect=setGlobalVar,shana_gravekeeper_magnus_already_triggered,1;
