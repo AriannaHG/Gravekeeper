@@ -1627,8 +1627,8 @@ specialEffect=setGlobalVar,shana_gravekeeper_magnus_already_triggered,1;
 specialEffect=enterCombat,@X26,@Y20,99; --todo change this if it behaves weird
 
 [DialogNode] ID=shana_gravekeeper_magnus_intro_noticedbyotherstransfertomagnus;
-speakerOverride=shana_gatemaster_boss_ari_gravekeeper_city_church_interior_;
-specialEffect=preventInteraction,3;
+statements=!!!;
+statements=(The creature stares balefully at you, held in place for now by an unseen force.);
 nextNodeID=shana_gravekeeper_magnus_intro_noticedbyotherstransfertomagnusb;
 
 [DialogNode] ID=shana_gravekeeper_magnus_intro_noticedbyotherstransfertomagnusb;
