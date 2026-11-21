@@ -6,6 +6,8 @@ description=Flawless prisms refined from undead ashes.; itemCategory=tool;
 volume=999; special=cargo; special=tradeGood;
 value=108;
 stackable=true;
+[ItemLight]
+ID=shana_cargo_ruinglass; red=0.1; blue=0.1; green=0.36; alpha=0.6; size=0.15; flicker=0.005; texture=krypton;
 
 --------------------------------------------------------------------------Cross content with Ports of Ill Repute (It's a great time!)
 

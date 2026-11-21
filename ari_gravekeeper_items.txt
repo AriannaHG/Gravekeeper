@@ -401,6 +401,23 @@ category=item; halfPage=true; rarity=3;
 title=Foul Remnant;
 text=<itemBig=ari_gk_foul_remnant><title=Foul Remnant><brAdj=>An overwhelming remnant of corruption left over from purging a relic of Life. While useless on its own, it seems like its tendrils flicker with power when held near an old, Dusty Book.;
 
+[ItemType]  name=Ruinglass;
+ID=shana_concentrated_soulglass; sprite=80;
+texture=gkart;
+stackable=true;
+journalID=journal_shana_concentrated_soulglass;
+description=A shimmering, oily prism. Extremely valuable, and extremely portable compared to Soulglass.;
+special=convertIntoCashAtEnd; special=sellForFullValue;
+value=2000;
+[ItemLight]
+ID=shana_concentrated_soulglass; red=0.46; blue=0.46; green=0; alpha=1; size=0.15; flicker=0.005; texture=krypton;
+[JournalEntry]
+ID=journal_shana_concentrated_soulglass;
+category=item; halfPage=true; rarity=2;
+title=Ruinglass;
+text=<itemBig=shana_concentrated_soulglass><title=Ruinglass><brAdj=>This prism was left behind when the disgusting contents of a Birthing Coffin were exposed to the intense heat and pressure of its implosion. Slick to the touch, a ruinous light shines from within.;
+
+
 [ItemType] ID=shana_fakecannontablet;
 texture=shana_fake_icon_gate_cannon;
 name = Replica <color=Gold> 'Gate: Cannon' <color=><adjX=2>Tablet;
