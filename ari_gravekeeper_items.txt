@@ -200,25 +200,26 @@ title=Soiled Diary;
 text=<itemBig=shana_susies_diary><title=Soiled Diary><brAdj=>...supposed to stay indoors at night, but Snowball's still missing and my parents aren't doing anything to help! Nobody's helping! I miss you, Snowball. Please don't be sick like the others...";
 
 
-[ItemType]  name=Unliving Barrier; --to use this, have a trigger that only triggers once spawn this in at start of combat if boss is alive, then have the boss pulse element 41011 out on incap via reaction (shape 8)
-  ID=shana_unliving_barrier_item; texture=gkart; sprite=91; weight=0;  itemCategory=hazard;
-  special=animated; special=cannotBePickedUp; special=transparent; special=canHangOnWalls;
-  blockLoE=true; blockLoS=true; blockWalking=true; blockJumping=true; journalID=shana_unliving_barrier_item_journal;
+[ItemType]  name=Unliving Barrier; --Use dummy combat item along with this.
+description=You need to clone the Unliving Barrier destroying trigger used in magnus arena (ari_gravekeeper_city_church_interior) to use this item.;
+ID=shana_unliving_barrier_item; texture=gkart; sprite=91; weight=0;  itemCategory=hazard;
+special=animated; special=cannotBePickedUp; special=transparent; special=canHangOnWalls;
+blockLoE=true; blockLoS=true; blockWalking=true; blockJumping=true; journalID=shana_unliving_barrier_item_journal;
 [ItemLight] 
 ID=shana_unliving_barrier_item; red=20; blue=24; green=0; alpha=0.6; size=0.4; flicker=0.02;
 [ItemReaction] 
-ID=shana_unliving_barrier_item; element=41011; element=leavingZone; newID=X; fx=shana_unliving_barrier_remove; --element 41011 will be pulsed on every boss kill, leavingZone to stop softlocks
+ID=shana_unliving_barrier_item; element=41011; element=leavingZone; newID=X; fx=shana_unliving_barrier_remove; --element 41011 will be pulsed on abbess sophia kill or via the Unliving Barrier destroying trigger, leavingZone to stop softlocks
 [JournalEntry]
 ID=shana_unliving_barrier_item_journal;
 category=item; halfPage=true; rarity=2;
 title=Unliving Barrier;
-text=<itemBig=shana_unliving_barrier_item><title=Unliving Barrier><brAdj=>Potent Ruin magic forms this unassailable barrier, the presence of a nearby, powerful Undead (or Undead-adjacent creature) keeping it everlastingly stable.;
+text=<itemBig=shana_unliving_barrier_item><title=Unliving Barrier><brAdj=>Potent Ruin magic forms this unassailable barrier, the presence of nearby Undead (or Undead-adjacent) creature(s) keeping it everlastingly stable.;
 
 
 [ItemType]  name=Unlight;
 ID=barrier_unlight; texture=gkart; sprite=60; weight=0;  itemCategory=hazard;
 special=animated; special=cannotBePickedUp; special=transparent; special=canHangOnWalls;
-blockLoE=true;
+blockLoE=true; blockLoS=true; blockWalking=true; blockJumping=true;
 [ItemLight]
 ID=barrier_unlight; red=0.6; blue=0.6; green=0.6; alpha=0.6; size=0.4; flicker=0.05;
 [JournalEntry]
@@ -408,14 +409,14 @@ stackable=true;
 journalID=journal_shana_concentrated_soulglass;
 description=A shimmering, oily prism. Extremely valuable, and extremely portable compared to Soulglass.;
 special=convertIntoCashAtEnd; special=sellForFullValue;
-value=2000;
+value=2500;
 [ItemLight]
 ID=shana_concentrated_soulglass; red=0.46; blue=0.46; green=0; alpha=1; size=0.15; flicker=0.005; texture=krypton;
 [JournalEntry]
 ID=journal_shana_concentrated_soulglass;
 category=item; halfPage=true; rarity=2;
 title=Ruinglass;
-text=<itemBig=shana_concentrated_soulglass><title=Ruinglass><brAdj=>This prism was left behind when the disgusting contents of a Birthing Coffin were exposed to the intense heat and pressure of its implosion. Slick to the touch, a ruinous light shines from within.;
+text=<itemBig=shana_concentrated_soulglass><title=Ruinglass><brAdj=>This valuable prism was left behind when the disgusting contents of a Birthing Coffin were subjected to the intense heat and pressure of its implosion. Slick to the touch, a ruinous light shines from within.;
 
 
 [ItemType] ID=shana_fakecannontablet;

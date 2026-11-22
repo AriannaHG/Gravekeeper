@@ -588,7 +588,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 	name=Bestow Ruin;
 	icon=icon_bestow_ruin;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=11212> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.; --todo change math
+	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=2*c:skill_Ruin> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.;
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -723,7 +723,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_bestow_ruin3;
 	actorValue=HP;
-	magnitude=-g:shana_bestow_ruin_casterruinskill;
+	magnitude=-2*g:shana_bestow_ruin_casterruinskill;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -746,7 +746,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_bestow_ruin3;
 	actorValue=HP;
-	magnitude=-g:shana_bestow_ruin_casterruinskill;
+	magnitude=-2*g:shana_bestow_ruin_casterruinskill;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -959,7 +959,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 	name=Subsume;
 	icon=icon_subsume;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=11212> damage. Then, if the target is dead, their corpse will be removed from combat.; --todo change math
+	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=15+c:skill_Ruin> damage. Then, if the target is dead, their corpse will be removed from combat.;
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -1020,7 +1020,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_subsume3;
 	actorValue=HP;
-	magnitude=-g:shana_subsume_casterruinskill;
+	magnitude=-15-g:shana_subsume_casterruinskill;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -1104,7 +1104,7 @@ element=combatEnd; newID=X;
 --	cooldown=50;
 	fReq=1 - c:shana_rotting_prison_used;
 	icon=icon_flesh_prison;
-	AIRatingBias=500; --this will almost always be used by amalgams unless they can do the funny with subsume TODO: Fix this so it doesn't use it turn 1 on a rando. Ideally I'd have it only used when enemies are within a certain range, but at the AI's discretion
+	AIRatingBias=500; --this will almost always be used by amalgams unless they can do the funny with subsume
 	mpCost=5;
 -- Although you commented this out (I assume for testing), if you did try to use this special=;, it only works on Actions set in an ActorClass's actions=; and not on Item action=;s.
 --	special=startBattleOnCooldown;
@@ -1285,7 +1285,7 @@ element=combatEnd; newID=X;
 	name=Rotting Prison;
 	icon=icon_flesh_prison;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Usable once per combat. Summons an Undead Abscess on each tile adjacent to the target. <n>Abscesses that would have been summoned on obstructed tiles are detonated instead, dealing <thinnerIcon=skill_Fire><math=11212> damage to the tile's occupant, if any.; --todo change math, can use c:skill_Fire
+	tooltip=This spell tracks its target, or their corpse if present. Usable once per combat. Summons an Undead Abscess on each tile adjacent to the target. <n>Abscesses that would have been summoned on obstructed tiles are detonated instead, dealing <thinnerIcon=skill_Fire><math=15*c:skill_Ruin> damage to the tile's occupant, if any. This skill deals damage based on the caster's <icon=skill_Ruin>.;
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -1373,7 +1373,7 @@ element=combatEnd; newID=X;
 [AvAffecter] --do big damage and have explosion vfx on unoccupiable tiles
 	ID=shana_rotting_prison3;
 	actorValue=HP;
-	magnitude=-10 * g:shana_rotting_prison_casterruinskill;
+	magnitude=-15 * g:shana_rotting_prison_casterruinskill;
 	duration=-2;
 	chance=100;
 	element=magic;

@@ -278,7 +278,7 @@ formula=t:shana_delay_sync0 + t:shana_delay_sync1 + t:shana_delay_sync2 + t:shan
 
 ------------------------------------------------------------subsume EXPECTED base damage formula (can't use g:shana_subsume_casterruinskill as that's only set at time of casting), set this in terms of current character stats
 [FormulaGlobal] ID=shana_subsumebasedamage;
-formula=c:skill_Ruin;
+formula=15+c:skill_Ruin;
 
 ------------------------------------------------------------subsume AI rating bias
 [FormulaGlobal] ID=shana_expectedsubsumedamage;
