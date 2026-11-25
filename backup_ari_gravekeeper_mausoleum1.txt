@@ -4,6 +4,7 @@ darkR=0; darkG=0; darkB=0;
  screenWaveFreq=0; screenDarkWaveFreq=0; screenWaveAmp=0.01; screenDarkWaveAmp=0.01; screenWaveSpeed=0.2; screenWaveAmp_reflect=0.0014; 
  bgTerrainTypeID=; bgFXID=; bgFX_sineWave=0; darkenedTileTexture=darkenedTile; bgScale=1; bgParallaxRatio=1; bgMoveSpeedX=0; bgMoveSpeedY=0; 
 paletteOverride=; zoneDirtPalette=pDirt; zoneGrassPalette=pGreen; zoneGrassDarkPalette=pGreen2; zoneStonePalette=pGreyD; zoneStoneDarkPalette=pGreyD2; zoneStoneLightPalette=pGreyD; zoneWaterPalette=pBlue; zoneDirtDarkPalette=pDirt; zoneWoodPalette=pWood; zoneWoodDarkPalette=pWoodDark; zoneMisc1Palette=pWoodDark; zoneMisc2Palette=pWoodDark; zoneMisc3Palette=pRed; zoneMisc4Palette=pBlue; zoneMisc5Palette=pGreen; zoneMisc6Palette=pOrange; zoneMisc7Palette=pYellow; zoneMisc8Palette=pPurple; 
+lockCameraAtX=-1; lockCameraAtY=-1; 
 
 combatMode=False; 
 
@@ -34,6 +35,9 @@ combatMode=False;
 [Item] ID=loot_bone_junk; q=1; containedIn=3; cSlot=5;
 [Item] ID=bone_spine; q=1; r=-90; x=16; y=49;
 [Item] ID=coffin_closed; q=1; x=16; y=51; containerID=4;
+[Item] ID=bone_spine; q=1; containedIn=4; cSlot=1;
+[Item] ID=shana_cape_noarmorbreak; q=1; containedIn=4; cSlot=3;
+[Item] ID=bones2; q=1; containedIn=4; cSlot=4;
 [Item] ID=loot_gp3; q=1; x=17; y=31;
 [Item] ID=skull2; q=1; r=360; x=17; y=32;
 [Item] ID=sunbeam_circle_med_dull; q=1; x=17; y=33;
@@ -698,6 +702,7 @@ combatMode=False;
 [Item] ID=bonePileDark; q=1; r=-90; x=81; y=38;
 [Item] ID=bonePileDark; q=1; r=90; x=81; y=40;
 [Item] ID=bonePileDark; q=1; r=-90; x=81; y=41;
+[Item] ID=shana_cape_noarmorbreak; q=1; x=82; y=6;
 [Item] ID=sunbeam_circle_med_dull; q=1; x=82; y=7;
 [Item] ID=loot_bone_junk; q=1; r=90; x=82; y=10;
 [Item] ID=loot_bone_junk; q=1; r=-180; x=82; y=11;
@@ -734,11 +739,11 @@ combatMode=False;
 
 
 [Actor]ID=ari_undead_abomination_enemy_ari_gravekeeper_mausoleum1_; name=Risen Abomination;
-actorTypeID=summoned_undead_abomination_enemy; sprite=; actorClass=ari_risenminion_class; secondaryClass=ari_abomination_class; actorClass3=; actorClass4=; movementSpeed=3; position=80,35; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman7; skinPalette=p54; armorPalette=pGreen; unarmoredPalette=pGreen; aiScript=wander_leash5_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=1; intelligence=0.5; honor=0.4; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_abomination_enemy; sprite=; actorClass=ari_risenminion_class; secondaryClass=ari_abomination_class; actorClass3=; actorClass4=; movementSpeed=3; position=80,35; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman7; skinPalette=p54; armorPalette=pGreen; unarmoredPalette=pGreen; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash5_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=1; intelligence=0.5; honor=0.4; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=abomination_head; faceSprite=; legsSprite=abomination_legs; armLSprite=abomination_arm; armRSprite=abomination_arm; torsoSprite=abomination_torso; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_abomination_blood_nova;  supportAbilities=ari_abomination_horrific_presence;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; ari_abomination_consume=1; ari_abomination_corpse_slam=1; ari_abomination_amalgamated_limb=1; ari_abomination_charge=1; ari_abomination_bonespear=1; ari_abomination_gravestrike=1; ari_abomination_infectious_bile=1; ari_abomination_corpse_expulsion=1; ari_abomination_class_XP=0; ari_abomination_class_XP_stars=0; 
+ supportAbilities=ari_abomination_blood_nova;  supportAbilities=ari_abomination_horrific_presence;  supportAbilities=; ari_abomination_consume=1; ari_abomination_corpse_slam=1; ari_abomination_amalgamated_limb=1; ari_abomination_charge=1; ari_abomination_bonespear=1; ari_abomination_gravestrike=1; ari_abomination_infectious_bile=1; ari_abomination_corpse_expulsion=1; 
 numRanksBought=ari_abomination_corpse_slam=1; 
 numRanksBought=ari_abomination_amalgamated_limb=1; 
 numRanksBought=ari_abomination_consume=1; 
@@ -761,15 +766,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_0; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=48,37; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=48,37; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -778,11 +785,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=51,39; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=51,39; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -795,7 +802,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -806,15 +821,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=47,33; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=47,33; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -823,11 +840,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonbow_enemy_ari_gravekeeper_mausoleum1_2; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=31,41; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=31,41; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
 numRanksBought=skill_Crossbow=2; 
 numRanksBought=skill_Shield=1; 
 
@@ -838,6 +855,8 @@ canSwap=False;
  actorValue=PhysEva; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_skeletonarcher_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 [ActorEffect]
  actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
 
@@ -850,11 +869,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_4; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=19,43; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=19,43; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -867,7 +886,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -878,11 +905,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_5; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=76,31; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=76,31; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -895,7 +922,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -906,11 +941,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_1; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=27,41; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=27,41; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -923,7 +958,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -934,11 +977,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_2; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=30,32; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=30,32; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -951,7 +994,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -962,15 +1013,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_2; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=15,41; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=15,41; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -979,15 +1032,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_3; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=17,39; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=17,39; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -996,15 +1051,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_1; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=32,48; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=32,48; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1013,11 +1070,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonbow_enemy_ari_gravekeeper_mausoleum1_; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=45,38; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=45,38; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
 numRanksBought=skill_Crossbow=2; 
 numRanksBought=skill_Shield=1; 
 
@@ -1028,6 +1085,8 @@ canSwap=False;
  actorValue=PhysEva; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_skeletonarcher_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 [ActorEffect]
  actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
 
@@ -1040,11 +1099,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmage_enemy_ari_gravekeeper_mausoleum1_0; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_mage_type_enemy; sprite=; actorClass=ari_skeletonmage_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=31,33; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.5; bravery=0.4; intelligence=0.6; honor=0.1; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_mage_type_enemy; sprite=; actorClass=ari_skeletonmage_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=31,33; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.5; bravery=0.4; intelligence=0.6; honor=0.1; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=dadzioskeleton_arm1; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; MP=15; MPMax=15; TrueMPMax=15; skill_Ruin=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_mage_essencerupture=1; ari_enemy_skeleton_mage_bombard_stage1=1; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; MP=15; MPMax=15; TrueMPMax=15; skill_Ruin=3; ari_skeleton_mage_essencerupture=1; ari_enemy_skeleton_mage_bombard_stage1=1; 
 numRanksBought=ari_skeleton_mage_essencerupture=1; 
 numRanksBought=ari_enemy_skeleton_mage_bombard_stage1=1; 
 numRanksBought=skill_Ruin=3; 
@@ -1052,6 +1111,8 @@ numRanksBought=skill_Ruin=3;
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonmage_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1061,15 +1122,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_4; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=29,49; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=29,49; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1078,15 +1141,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_5; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=31,49; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=31,49; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1095,11 +1160,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_6; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=80,32; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=80,32; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -1112,7 +1177,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1123,11 +1196,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonbow_enemy_ari_gravekeeper_mausoleum1_0; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=75,35; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=75,35; destination=-1,-1; facingRot=1350; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
 numRanksBought=skill_Crossbow=2; 
 numRanksBought=skill_Shield=1; 
 
@@ -1138,6 +1211,8 @@ canSwap=False;
  actorValue=PhysEva; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_skeletonarcher_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 [ActorEffect]
  actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
 
@@ -1150,11 +1225,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_7; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=81,39; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=81,39; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -1167,7 +1242,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1178,11 +1261,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonbow_enemy_ari_gravekeeper_mausoleum1_3; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=73,38; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarcher_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=73,38; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
 numRanksBought=skill_Crossbow=2; 
 numRanksBought=skill_Shield=1; 
 
@@ -1193,6 +1276,8 @@ canSwap=False;
  actorValue=PhysEva; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_skeletonarcher_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 [ActorEffect]
  actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
 
@@ -1205,11 +1290,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmelee_enemy_ari_gravekeeper_mausoleum1_0; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=50,31; destination=-1,-1; facingRot=1620; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonwarrior_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=3; position=50,31; destination=-1,-1; facingRot=1620; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.7; bravery=1; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=knight_arm; armRSprite=knight_arm; torsoSprite=guardian_torso; shoulderLSprite=guardian_shoulder; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Sword=3; skill_Shield=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_warrior_charge_enemy=1; ari_skeletonwarrior_class_enemy_XP=0; ari_skeletonwarrior_class_enemy_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; HPMax=30; skill_Sword=3; skill_Shield=3; ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=ari_skeleton_warrior_charge_enemy=1; 
 numRanksBought=skill_Sword=3; 
 numRanksBought=skill_Shield=3; 
@@ -1222,7 +1307,15 @@ canSwap=False;
 [ActorEffect]
  actorValue=PhysDef; sourceAVAffecter=ari_summoned_shield; sourceType=item; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=1; duration=-1;
 [ActorEffect]
- actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=9; duration=-1;
+ actorValue=TrueHPMax; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=skill_Sword; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Shield; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=3; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonwarrior_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=5; duration=-1;
+[ActorEffect]
+ actorValue=PhysEva; sourceAVAffecter=shieldBonus; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=18; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1233,15 +1326,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_6; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=79,6; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=79,6; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1249,16 +1344,18 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 
-[Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_7; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=82,5; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
- headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
-partSpritesThatTakePriorityOverClass=torso; 
-
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+[Actor]ID=zombie_ari_gravekeeper_mausoleum1_0; name=?;
+actorTypeID=zombie; sprite=; actorClass=none; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=11; position=83,6; destination=-1,-1; facingRot=180; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=True; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=none; combatTeam=; clothPalette=pB; skinPalette=pHuman1; armorPalette=pUnarmored; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=chase; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=True; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=4; bravery=4; intelligence=0.3; honor=0; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+ headSprite=zomb_head; faceSprite=zomb_face; legsSprite=zomb_legs; armLSprite=zomb_arm; armRSprite=zomb_arm; torsoSprite=zomb_torso; shoulderLSprite=; shoulderRSprite=; backSprite=;
+ supportAbilities=counter;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=PhysAtk; sourceAVAffecter=av_undead1; hideAllEffects=True; showNoDescription=True; durationIsWorldtimeDays=False; magnitude=4; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=av_undead2; hideAllEffects=True; showNoDescription=True; durationIsWorldtimeDays=False; magnitude=2; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1267,15 +1364,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_8; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=83,9; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=83,9; destination=-1,-1; facingRot=1260; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1283,16 +1382,18 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 
-[Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_9; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=83,6; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
- headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
-partSpritesThatTakePriorityOverClass=torso; 
-
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+[Actor]ID=zombie_ari_gravekeeper_mausoleum1_; name=!;
+actorTypeID=zombie; sprite=; actorClass=none; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=11; position=82,5; destination=-1,-1; facingRot=90; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=True; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=none; combatTeam=; clothPalette=pB; skinPalette=pHuman1; armorPalette=pUnarmored; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=chase; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=True; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=4; bravery=4; intelligence=0.3; honor=0; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+ headSprite=zomb_head; faceSprite=zomb_face; legsSprite=zomb_legs; armLSprite=zomb_arm; armRSprite=zomb_arm; torsoSprite=zomb_torso; shoulderLSprite=; shoulderRSprite=; backSprite=;
+ supportAbilities=counter;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=PhysAtk; sourceAVAffecter=av_undead1; hideAllEffects=True; showNoDescription=True; durationIsWorldtimeDays=False; magnitude=4; duration=-1;
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=av_undead2; hideAllEffects=True; showNoDescription=True; durationIsWorldtimeDays=False; magnitude=2; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1301,15 +1402,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_10; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=80,8; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=80,8; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1318,15 +1421,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_11; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=77,5; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=77,5; destination=-1,-1; facingRot=1440; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1335,15 +1440,17 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_zombie_minion_enemy_ari_gravekeeper_mausoleum1_12; name=Undead Zombie;
-actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=83,11; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_zombie_enemy; sprite=; actorClass=ari_zombie_class; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=83,11; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pHuman12; skinPalette=p18; armorPalette=pBloodyMess_slow; unarmoredPalette=pBloodyMess_slow; equipmentDoesntChangeArmorPalette=False; aiScript=wander_leash1_slow; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.8; bravery=0.5; intelligence=0.3; honor=0.2; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=zombie_head; faceSprite=; legsSprite=zombie_legs; armLSprite=zombie_arm; armRSprite=zombie_arm; torsoSprite=zombie_body; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; sailor_XP_stars=0; warrior_XP_stars=0; 
+ supportAbilities=ari_enemy_resurrection_passive2;  supportAbilities=;  supportAbilities=; 
 
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=priority; sourceAVAffecter=ari_zombie_class; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=-0.5; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1352,11 +1459,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmage_enemy_ari_gravekeeper_mausoleum1_; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_mage_type_enemy; sprite=; actorClass=ari_skeletonmage_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=46,6; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.5; bravery=0.4; intelligence=0.6; honor=0.1; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
+actorTypeID=summoned_undead_skeleton_mage_type_enemy; sprite=; actorClass=ari_skeletonmage_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=46,6; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.5; bravery=0.4; intelligence=0.6; honor=0.1; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=False; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=dadzioskeleton_arm1; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; MP=15; MPMax=15; TrueMPMax=15; skill_Ruin=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_mage_essencerupture=1; ari_enemy_skeleton_mage_bombard_stage1=1; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; MP=15; MPMax=15; TrueMPMax=15; skill_Ruin=3; ari_skeleton_mage_essencerupture=1; ari_enemy_skeleton_mage_bombard_stage1=1; 
 numRanksBought=ari_skeleton_mage_essencerupture=1; 
 numRanksBought=ari_enemy_skeleton_mage_bombard_stage1=1; 
 numRanksBought=skill_Ruin=3; 
@@ -1364,6 +1471,8 @@ numRanksBought=skill_Ruin=3;
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonmage_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
@@ -1373,11 +1482,11 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [Actor]ID=summoned_undead_skeletonmage_enemy_ari_gravekeeper_mausoleum1_1; name=Undead Skeleton;
-actorTypeID=summoned_undead_skeleton_mage_type_enemy; sprite=; actorClass=ari_skeletonmage_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=49,6; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.5; bravery=0.4; intelligence=0.6; honor=0.1; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
+actorTypeID=summoned_undead_skeleton_mage_type_enemy; sprite=; actorClass=ari_skeletonmage_class_enemy; secondaryClass=; actorClass3=; actorClass4=; movementSpeed=2; position=49,6; destination=-1,-1; facingRot=1170; actualRot=0; incapacitated=False; canSwap=False; canAttractAttention=True; givesXP=True; canDespawn=False; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; alreadyKOdOnce=False; canManipCorpse=True; idleAnimOverride=; combatMusicOverride=; statementPrefix=; hostile=True; fearless=True; unkillable=False; factionBoss=False; faction=enemy; combatTeam=; clothPalette=pBlack; skinPalette=pCorpryst; armorPalette=pIron; unarmoredPalette=pUnarmored; equipmentDoesntChangeArmorPalette=False; aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0; canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False; favoredHand=0; incapacitated=False; dialogNodeID=; aggressiveness=0.5; bravery=0.4; intelligence=0.6; honor=0.1; aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0; totalXP=0; damageTaken=0; timesKOd=0; mountedOn=; mountedBy=; male=True; movementType=;
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=dadzioskeleton_legs1; armLSprite=dadzioskeleton_arm1; armRSprite=dadzioskeleton_arm1; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=; shoulderRSprite=; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; MP=15; MPMax=15; TrueMPMax=15; skill_Ruin=3; sailor_XP_stars=0; warrior_XP_stars=0; ari_skeleton_mage_essencerupture=1; ari_enemy_skeleton_mage_bombard_stage1=1; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; MP=15; MPMax=15; TrueMPMax=15; skill_Ruin=3; ari_skeleton_mage_essencerupture=1; ari_enemy_skeleton_mage_bombard_stage1=1; 
 numRanksBought=ari_skeleton_mage_essencerupture=1; 
 numRanksBought=ari_enemy_skeleton_mage_bombard_stage1=1; 
 numRanksBought=skill_Ruin=3; 
@@ -1385,6 +1494,8 @@ numRanksBought=skill_Ruin=3;
 [ActorState]
 canSwap=False;
 
+[ActorEffect]
+ actorValue=skill_Ruin; sourceAVAffecter=ari_skeletonmage_class_enemy; sourceType=class; hideAllEffects=False; showNoDescription=False; durationIsWorldtimeDays=False; magnitude=6; duration=-1;
 
 [ActorInventory]
 style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9; 
