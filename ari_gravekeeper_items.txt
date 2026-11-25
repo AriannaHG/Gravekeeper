@@ -538,6 +538,24 @@ triggerImmediatelyOnEnteringZone=False; triggeredByElement=none; travelModeOnly=
 [GlobalTriggerEffect] --all credit to quo and Devonmartino for this, they're wizards! increment months counter at start of month if flag is set
 ID=tNewDay; effectID=executeDialogEffect; sValue=setGlobalVar,shana_blackmail_months_counter,@Rg:shana_blackmail_months_counter + 1; sValue2=; bValue1=False; bValue2=False; fValue=0; delay=0; fReq=g:shana_blackmail_flag * not:m:time_days(2); taskString=; xValue=-1; yValue=-1;
 
+[ItemType]  name=Calcified Cloak;
+ID=shana_cape_noarmorbreak; sprite=234;
+description=Inflexible cloak that grants immunity to Armor Break.;
+weight=0; volume=1; value=20;
+itemCategory=4;
+pR=p72;
+pB=p72;
+journalID=shana_journal_cape_noarmorbreak;
+[ItemEffect]
+ID=shana_cape_noarmorbreak; actorValue=PhysDef; magnitude=2; duration=-1;
+[ItemReaction]
+ID=shana_cape_noarmorbreak; actorValues=breakArmor; damageMultiplier=0;
+[JournalEntry]
+ID=shana_journal_cape_noarmorbreak;
+category=equipment; halfPage=true; rarity=2;
+title=Calcified Cloak;
+text=<itemBig=shana_cape_noarmorbreak><title=Calcified Cloak><brAdj=>This cloak has been comprehensively hardened through exposure to many, many skeletons' worth of bone dust over the years. Wearing it over your armor should protect it from being broken.;
+
 [ItemType]  name=Ichorous Lump;
 ID=shana_trigger_rot; itemCategory=weapon; element=ruin;
 texture=gkart; sprite=24; enhanceDoesntAlterPalettes=true;
