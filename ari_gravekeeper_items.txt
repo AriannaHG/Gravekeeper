@@ -462,7 +462,7 @@ description=A sack that stores the dues you are owed. <textIf= It is currently i
 --<math=5000 * g:shana_blackmail_months_counter><icon=gp>
 --<finalTextIf=asshole=1 - g:shana_blackmail_flag * g:shana_blackmail_months_counter>Use to disgorge the <math=5000 * g:shana_blackmail_months_counter><icon=gp> within.
 
-ID=shana_blackmail_sack; sprite=736; value=10;
+ID=shana_blackmail_sack; sprite=736; value=9999;
 pR=p26;
 pB=pPurple2;
 action=shana_blackmail_sack_collect;
@@ -541,20 +541,22 @@ ID=tNewDay; effectID=executeDialogEffect; sValue=setGlobalVar,shana_blackmail_mo
 [ItemType]  name=Calcified Cloak;
 ID=shana_cape_noarmorbreak; sprite=234;
 description=Inflexible cloak that grants immunity to Armor Break.;
-weight=0; volume=1; value=20;
+weight=0; volume=1; value=2800;
 itemCategory=4;
 pR=p72;
 pB=p72;
 journalID=shana_journal_cape_noarmorbreak;
 [ItemEffect]
 ID=shana_cape_noarmorbreak; actorValue=PhysDef; magnitude=2; duration=-1;
+[ItemEffect]
+ID=shana_cape_noarmorbreak; actorValue=MagEva; magnitude=-5; duration=-1;
 [ItemReaction]
 ID=shana_cape_noarmorbreak; actorValues=breakArmor; damageMultiplier=0;
 [JournalEntry]
 ID=shana_journal_cape_noarmorbreak;
 category=equipment; halfPage=true; rarity=2;
 title=Calcified Cloak;
-text=<itemBig=shana_cape_noarmorbreak><title=Calcified Cloak><brAdj=>This cloak has been comprehensively hardened through exposure to many, many skeletons' worth of bone dust over the years. Wearing it over your armor should protect it from being broken.;
+text=<itemBig=shana_cape_noarmorbreak><title=Calcified Cloak><brAdj=>This cloak has been comprehensively hardened through exposure to many, many skeletons' worth of bone dust over the years. Wearing this cloak over your armor will prevent it from being broken.;
 
 [ItemType]  name=Ichorous Lump;
 ID=shana_trigger_rot; itemCategory=weapon; element=ruin;

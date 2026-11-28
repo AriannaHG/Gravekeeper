@@ -172,14 +172,22 @@ formula=-0.75 * d:grimoireActualDamage_tier1;
 formula=min:1:d:grimoireConvertedHeal_tier4;
 
 
-[FormulaGlobal] ID=ruinCastDmg0;
+[FormulaGlobal] ID=ruinCastDmg0_pt1;
 formula=-c:MagAtk - c:skill_Ruin - m:isItThisDayOfWeek(5) + t:MagDef;
+[FormulaGlobal] ID=ruinCastDmg0;
+formula=d:ruinCastDmg0_pt1 * d:magDefPercent * d:supportAbilMagDmgMult;
+
+[FormulaGlobal] ID=shana_delayedskillruinCastDmg0_pt1;
+formula=-g:shana_delayed_skill_castermagatk - g:shana_delayed_skill_casterruinskill - m:isItThisDayOfWeek(5) + t:MagDef;
+[FormulaGlobal] ID=shana_delayedskillruinCastDmg0;
+formula=d:shana_delayedskillruinCastDmg0_pt1 * d:magDefPercent * d:supportAbilMagDmgMult;
 
 [FormulaGlobal] ID=rotCastDmgCalcpt1;
 formula=c:skill_Ruin - d:ruinDmg(x) - t:skill_Ruin; --ruindmg is negative but rot should be positive
-
+[FormulaGlobal] ID=rotCastDmgCalcpt2;
+formula=d:rotCastDmgCalcpt1(x) * d:magDefPercent * d:supportAbilMagDmgMult;
 [FormulaGlobal] ID=rotCastDmgCalc;
-formula=abs:d:rotCastDmgCalcpt1(x);
+formula=abs:d:rotCastDmgCalcpt2(x);
 
 
 
@@ -278,7 +286,7 @@ formula=t:shana_delay_sync0 + t:shana_delay_sync1 + t:shana_delay_sync2 + t:shan
 
 ------------------------------------------------------------subsume EXPECTED base damage formula (can't use g:shana_subsume_casterruinskill as that's only set at time of casting), set this in terms of current character stats
 [FormulaGlobal] ID=shana_subsumebasedamage;
-formula=15+c:skill_Ruin;
+formula=c:MagAtk+c:skill_Ruin+m:isItThisDayOfWeek(5)+7-t:skill_Ruin-t:MagDef;
 
 ------------------------------------------------------------subsume AI rating bias
 [FormulaGlobal] ID=shana_expectedsubsumedamage;

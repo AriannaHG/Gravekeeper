@@ -311,6 +311,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 -- The actual charging part of Necrotize.
 [Action] ID=shana_necrotize2;
 	name=Necrotize;
+	tooltip=This spell tracks its target, or their corpse if present, and cannot be evaded. Affects the target and all within three squares of them, inflicting stacks of Rot<icon=icon_gravekeeper_rot> equal to maximum <icon=HP>.;
 	icon=icon_fire2;
 	chargeTime=20;
 	special=requiresCharging;
@@ -394,8 +395,8 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_necrotize3;
 -- Set to HP just for testing.
-	actorValue=HP;
-	magnitude=-c:HPMax;
+	actorValue=ari_rot_status_enemy;
+	magnitude=c:HPMax * rxn:ruin + d:1rotcalc + t:ari_rot_status_enemy;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -573,10 +574,21 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 -- This sets my global variable.
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=setGlobalVar_math,shana_bestow_ruin_casterruinskill,t:skill_Ruin;
+    magnitude=setGlobalVar_math,shana_delayed_skill_casterruinskill,t:skill_Ruin;
     duration=1;
     chance=100;
-
+[AvAffecterAoE]
+    ID=shana_bestow_ruin2set;
+    cloneFrom=oneTile;
+	aoeCasterAsOrigin=true; --required so the target is caster
+[AvAffecter]
+	ID=shana_bestow_ruin2set;
+-- This sets my global variable.
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_math,shana_delayed_skill_castermagatk,t:MagAtk;
+    duration=1;
+    chance=100;
 [AvAffecterAoE]
     ID=shana_bestow_ruin2set;
     cloneFrom=oneTile;
@@ -588,7 +600,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 	name=Bestow Ruin;
 	icon=icon_bestow_ruin;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=2*c:skill_Ruin> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.;
+	tooltip=This spell tracks its target, or their corpse if present, and cannot be evaded. Deals <thinnerIcon=skill_Ruin><math=d:ruinCastDmg0*-0.4+4> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.;
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -723,7 +735,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_bestow_ruin3;
 	actorValue=HP;
-	magnitude=-2*g:shana_bestow_ruin_casterruinskill;
+	magnitude=d:shana_delayedskillruinCastDmg0 * 0.4 - 4;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -746,7 +758,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_bestow_ruin3;
 	actorValue=HP;
-	magnitude=-2*g:shana_bestow_ruin_casterruinskill;
+	magnitude=d:shana_delayedskillruinCastDmg0 * 0.4 - 4;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -944,10 +956,21 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 -- This sets my global variable.
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=setGlobalVar_math,shana_subsume_casterruinskill,t:skill_Ruin;
+    magnitude=setGlobalVar_math,shana_delayed_skill_casterruinskill,t:skill_Ruin;
     duration=1;
     chance=100;
-
+[AvAffecterAoE]
+    ID=shana_subsume2set;
+    cloneFrom=oneTile;
+	aoeCasterAsOrigin=true; --required so the target is caster
+[AvAffecter]
+	ID=shana_subsume2set;
+-- This sets my global variable.
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_math,shana_delayed_skill_castermagatk,t:MagAtk;
+    duration=1;
+    chance=100;
 [AvAffecterAoE]
     ID=shana_subsume2set;
     cloneFrom=oneTile;
@@ -959,7 +982,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 	name=Subsume;
 	icon=icon_subsume;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=15+c:skill_Ruin> damage. Then, if the target is dead, their corpse will be removed from combat.;
+	tooltip=This spell tracks its target, or their corpse if present, and cannot be evaded. Deals <thinnerIcon=skill_Ruin><math=d:ruinCastDmg0*-0.8+7> damage. Then, if the target is dead, their corpse will be removed from combat.;
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -1020,7 +1043,7 @@ ID=shana_delay_sync0; element=41005; action=shana_expurgate3;
 [AvAffecter]
 	ID=shana_subsume3;
 	actorValue=HP;
-	magnitude=-15-g:shana_subsume_casterruinskill;
+	magnitude=d:shana_delayedskillruinCastDmg0 * 0.8 - 7;
 	duration=-2;
 --	actorValue=ari_rot_status_enemy;
 --	magnitude=t:ari_rot_status_enemy + g:shana_target_maxhp_gvar;
@@ -1270,10 +1293,21 @@ element=combatEnd; newID=X;
 -- This sets my global variable.
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=setGlobalVar_math,shana_rotting_prison_casterruinskill,t:skill_Ruin;
+    magnitude=setGlobalVar_math,shana_delayed_skill_casterruinskill,t:skill_Ruin;
     duration=1;
     chance=100;
-
+[AvAffecterAoE]
+    ID=shana_rotting_prison2set;
+    cloneFrom=oneTile;
+	aoeCasterAsOrigin=true; --required so the target is caster
+[AvAffecter]
+	ID=shana_rotting_prison2set;
+-- This sets my global variable.
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_math,shana_delayed_skill_castermagatk,t:MagAtk;
+    duration=1;
+    chance=100;
 [AvAffecterAoE]
     ID=shana_rotting_prison2set;
     cloneFrom=oneTile;
@@ -1285,7 +1319,7 @@ element=combatEnd; newID=X;
 	name=Rotting Prison;
 	icon=icon_flesh_prison;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Usable once per combat. Summons an Undead Abscess on each tile adjacent to the target. <n>Abscesses that would have been summoned on obstructed tiles are detonated instead, dealing <thinnerIcon=skill_Fire><math=15*c:skill_Ruin> damage to the tile's occupant, if any. This skill deals damage based on the caster's <icon=skill_Ruin>.;
+	tooltip=This spell tracks its target, or their corpse if present, and cannot be evaded. Usable once per combat. Summons an Undead Abscess on each tile adjacent to the target. <n>Abscesses that would have been summoned on obstructed tiles are detonated instead, dealing <thinnerIcon=skill_Fire><math=d:ruinCastDmg0*-1.2+15> damage to the tile's occupant, if any. This skill deals damage based on the caster's <icon=skill_Ruin>.;
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -1373,7 +1407,7 @@ element=combatEnd; newID=X;
 [AvAffecter] --do big damage and have explosion vfx on unoccupiable tiles
 	ID=shana_rotting_prison3;
 	actorValue=HP;
-	magnitude=-15 * g:shana_rotting_prison_casterruinskill;
+	magnitude=d:shana_delayedskillruinCastDmg0 * 1.2 - 15;
 	duration=-2;
 	chance=100;
 	element=magic;
@@ -1558,10 +1592,21 @@ element=combatEnd; newID=X;
 -- This sets my global variable.
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=setGlobalVar_math,shana_putrid_panopticon_casterruinskill,t:skill_Ruin;
+    magnitude=setGlobalVar_math,shana_delayed_skill_casterruinskill,t:skill_Ruin;
     duration=1;
     chance=100;
-
+[AvAffecterAoE]
+    ID=shana_putrid_panopticon2set;
+    cloneFrom=oneTile;
+	aoeCasterAsOrigin=true; --required so the target is caster
+[AvAffecter]
+	ID=shana_putrid_panopticon2set;
+-- This sets my global variable.
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_math,shana_delayed_skill_castermagatk,t:MagAtk;
+    duration=1;
+    chance=100;
 [AvAffecterAoE]
     ID=shana_putrid_panopticon2set;
     cloneFrom=oneTile;
@@ -1573,7 +1618,7 @@ element=combatEnd; newID=X;
 	name=Putrid Panopticon;
 	icon=icon_bestow_ruin;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=11212> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.; --todo change math
+	tooltip=This spell tracks its target, or their corpse if present, and cannot be evaded. Deals <thinnerIcon=skill_Ruin><math=11212> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.; --todo change math
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
@@ -1914,14 +1959,26 @@ element=combatEnd; newID=X;
 -- This sets my global variable.
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=setGlobalVar_math,shana_expurgate_casterruinskill,t:skill_Ruin;
+    magnitude=setGlobalVar_math,shana_delayed_skill_casterruinskill,t:skill_Ruin;
     duration=1;
     chance=100;
-
 [AvAffecterAoE]
     ID=shana_expurgate2set;
     cloneFrom=oneTile;
 	aoeCasterAsOrigin=true; --required so the target is caster
+[AvAffecter]
+	ID=shana_expurgate2set;
+-- This sets my global variable.
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_math,shana_delayed_skill_castermagatk,t:MagAtk;
+    duration=1;
+    chance=100;
+[AvAffecterAoE]
+    ID=shana_expurgate2set;
+    cloneFrom=oneTile;
+	aoeCasterAsOrigin=true; --required so the target is caster
+
 
 
 -- The actual charging part of Expurgate.
@@ -1929,7 +1986,7 @@ element=combatEnd; newID=X;
 	name=Expurgate;
 	icon=icon_bestow_ruin;
 	chargeTime=20;
-	tooltip=This spell tracks its target, or their corpse if present. Deals <thinnerIcon=skill_Ruin><math=11212> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.; --todo change math
+	tooltip=This spell tracks its target, or their corpse if present, and cannot be evaded. Deals <thinnerIcon=skill_Ruin><math=11212> damage to the target and all others in the same row, column, and diagonals, then enchants the weapons of all affected with ruinous energy.; --todo change math
 	special=requiresCharging;
 	casterAnimation=shoulderbash;
 --	FXOnCaster=darken_major;
