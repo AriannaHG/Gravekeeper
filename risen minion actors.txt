@@ -6883,6 +6883,61 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 [ActorItem] ID=ari_summoned_shield; cSlot=1; containerID=1;
 
 
+
+----------------------------------------------------------------Rifle Skeleton
+[ActorPrefab]ID=summoned_undead_skeletonrifle_enemy; name=Undead Skeleton;
+actorTypeID=summoned_undead_skeleton_enemy;
+sprite=;
+actorClass=ari_skeletonarcher_class; secondaryClass=sailor; actorClass3=; actorClass4=;
+movementSpeed=3; mountedOn=; mountedBy=; movementType=; position=21,32; destination=-1,-1; facingRot=1170; actualRot=0;
+incapacitated=False; alreadyKOdOnce=False; timesKOd=0; unkillable=False; damageTaken=0; canDespawn=False; canSwap=False;
+totalXP=0; givesXP=True; canAttractAttention=True; canEditAppearance=True; canLootCorpse=False; canControlFullyIfControllable=True; controllable=False; playerCanOpenInv=False; canManipCorpse=True;
+idleAnimOverride=; combatMusicOverride=; statementPrefix=;
+hostile=True; factionBoss=False; faction=enemy; combatTeam=; armorPalette=pSteel; --clothPalette=palettePurpleCloth;
+aiScript=idle; aiTarget=; aiVarX=0; aiVarY=0; aiVarX2=0; aiVarY2=0;
+aiRating_bonusToNotMoving=0; aiRating_priorityMult=1; ai_extraTime=0;
+canApplyDifficultyMods=False; difficultyModeSupportAbilAdded=False;
+dialogNodeID=;
+aggressiveness=0.6; bravery=0.8; intelligence=0.5; honor=0.2; fearless=True; favoredHand=0; male=True;
+
+--armLSprite=knight_arm;
+armRSprite=knight_arm;
+--torsoSprite=guardian_torso;
+shoulderLSprite=ranger_shoulderL;
+shoulderRSprite=guardian_shoulder; backSprite=;
+legsSprite=legs_heavyBoots;
+partSpritesThatTakePriorityOverClass=torso;
+
+supportAbilities=ari_enemy_resurrection_passive1;
+supportAbilities=counterPush;
+
+skill_Crossbow=5;
+skill_Shield=1;
+
+sailor_XP_stars=0;
+warrior_XP_stars=0;
+
+numRanksBought=skill_Crossbow=2;
+numRanksBought=skill_Shield=1;
+
+ari_undead_enemy_AV=1;
+
+Sai_heave=3; Sai_rope=3; Sai_swagger=2;
+
+HP=40; HPMax=40; TrueHPMax=40;
+MP=5; MPMax=5; TrueMPMax=5;
+
+[ActorState]
+canSwap=False;
+
+[ActorInventory]
+style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=False; shopContainer=False; canOnlyContainItemsWithThisProperty=none; capacity=9;
+
+
+[ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+
+
+
 ----------------------------------------------------------------Skeleton Mage
 [ActorPrefab]ID=summoned_undead_skeletonmage_enemy; name=Undead Skeleton;
 actorTypeID=summoned_undead_skeleton_mage_type_enemy;
@@ -7235,7 +7290,7 @@ unarmedAction = ari_infectPunch_enemy;
 journalID=shana_journal_fareem_boss;
 [JournalEntry]
 ID=shana_journal_fareem_boss;
-category=creature; halfPage=false; rarity=4;
+category=creature; halfPage=false; rarity=2;
 title=Yokaze;
 text=<icon=classIcon_ari_gravekeeper><title=Yokaze><brAdj=>    A victim of bad timing. Formerly innocent. Undead. Her yumi inflicts Rot<icon=icon_gravekeeper_rot> in lieu of direct damage.<n>    "How dare she. How dare she flaunt her eyesight in such a manner. How dare she, a mere traveller, show her face in Barrow, and imply she can change things. Imply that she's not in any danger. They must all be punished. I will punish her. Such an insult to my abilities cannot go unanswered. Such an insult to me cannot go unanswered. I will make her see the error of her ways, and when I'm done she'll want to claw out her eyes, those bright and shining eyes, the eyes she's so proud of. Oh, but I won't let her. Let her frivolous heart endure torture without end in perfect clarity, let her see her victims beg for mercy even as her precious yumi rots them from the inside out. I won't let her leave. I can't let her leave." - Abbess Sophia;
 --todo: Make an icon similar to j_fareem in vanilla, by exporting the settings and colours of the fareem art into furdabips palette viewer, manually setting palettes, and saving as. Only do this once art is finalized because it's a pain to change afterwards
