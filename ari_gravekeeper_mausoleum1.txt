@@ -845,7 +845,7 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
 partSpritesThatTakePriorityOverClass=torso; 
 
  supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
-numRanksBought=skill_Crossbow=2; 
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1075,7 +1075,7 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
 partSpritesThatTakePriorityOverClass=torso; 
 
  supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
-numRanksBought=skill_Crossbow=2; 
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1201,7 +1201,7 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
 partSpritesThatTakePriorityOverClass=torso; 
 
  supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
-numRanksBought=skill_Crossbow=2; 
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1266,7 +1266,7 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
 partSpritesThatTakePriorityOverClass=torso; 
 
  supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=;  supportAbilities=; skill_Shield=1; 
-numRanksBought=skill_Crossbow=2; 
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]

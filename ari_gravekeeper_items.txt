@@ -683,3 +683,23 @@ ID=shana_modAttackPorts_item_AIbonus; element=endTurn; aiRatingModForHostilesOnl
 [AvAffecterAoE]
 	ID=shana_modAttackPorts_act_AIbonus;
 	cloneFrom=oneTile;
+
+[ItemType]  name=Status Effect: Rot;
+description=A detailed explanation of a status effect. <color=Gold>'Look'<color=White> at it to read it.;
+ID=shana_statusbook_rot; sprite=68; value=30;  texture=gkart;
+pR=pRedD2; pG=pBoneDark; pB=pGrey;
+[JournalEntry]
+ID=item_shana_statusbook_rot;
+category=artifact; halfPage=false; rarity=2;
+title=Rot;
+text=<iconBig=icon_rot><icon=icon_gravekeeper_rot> <title=Rot><brAdj=>        Rot<icon=icon_gravekeeper_rot> takes effect at the end of a creature's turn. When triggered, it first attempts to spread part of itself to the host creature’s allies. Both the chance of spreading and the area affected increase with stack size. It then inflicts <icon=skill_Ruin> damage to the host creature equal to its stack size. Creatures infected by the Rot are reanimated as a Zombie on death, the allegiance and characteristics of which being dependant on the source of the Rot.<n=>        Rot is doubly affected by the victim's <icon=skill_Ruin> resistance, as it impacts both the amount of Rot inflicted as well as the subsequent <icon=skill_Ruin> damage taken.;
+
+[ItemType]  name=Status Effect: Creeping Death;
+description=A detailed explanation of a status effect. <color=Gold>'Look'<color=White> at it to read it.;
+ID=shana_statusbook_creeping_death; sprite=69; value=30;  texture=gkart;
+pR=pRedD2; pG=pBoneDark; pB=pGrey;
+[JournalEntry]
+ID=item_shana_statusbook_creeping_death;
+category=artifact; halfPage=true; rarity=2;
+title=Creeping Death;
+text=<iconBig=icon_creeping_death> <title=Creeping Death><brAdj=>        Creatures unfortunate enough to be plagued by the Creeping Death take 2 stacks of Rot<icon=icon_gravekeeper_rot> at the beginning of each of their turns, and an additional stack when it is reapplied.;

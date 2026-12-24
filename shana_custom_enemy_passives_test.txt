@@ -598,7 +598,7 @@ XPCostFloorToNearest = 0;
 	actorValue=shana_reckoning_mark;
 	magnitude=1;
 	chance=100;
-	duration=999; --todo change this to -1 after finish testing so its invisible
+	duration=-1;
 	visibleMiss=false;
 [AvAffecterAoE]
 	ID=shana_propagate_reckoning_mark_to_enemy; shape=7;
@@ -629,7 +629,7 @@ XPCostFloorToNearest = 0;
 	actorValue=shana_reckoning_mark;
 	magnitude=1;
 	chance=100;
-	duration=999; --todo change this to -1 after finish testing so its invisible
+	duration=-1;
 	visibleMiss=false;
 [AvAffecterAoE]
 	ID=shana_propagate_reckoning_mark_to_allies; shape=7;
@@ -728,11 +728,11 @@ harmfulMagnitude = 0;
 affectsActors = true;
 canAffectIncapped = true;
 showDamageNumbers = true;
-showDamageNumbersMagnitude = true; --todo set to false when done testing
+showDamageNumbersMagnitude = true;
 showDamageNumbersSign = false;
-showDamageNumbersIcon = true; --todo set to false when done testing
+showDamageNumbersIcon = true;
 showDamageNumbersElements = false;
-showDamageNumbersIconInTooltips = true; --todo set to false when done testing
+showDamageNumbersIconInTooltips = true;
 damageNumberColor_Positive = Green;
 damageNumberColor_Negative = Green;
 actorPaletteOverride =;
@@ -740,7 +740,7 @@ actorPaletteOverrideDuration = 0;
 elementReactionModifiesDuration = false;
 canBeRemovedByNonspecificAVEffectRemoval = false;
 recordInActorData = true;
-showEvaluationInfo = true; --todo set to false when done testing
+showEvaluationInfo = true;
 allowDecimalValues = false;
 percentage = false;
 XPCostBase = 0;
@@ -770,7 +770,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
    	canSelectEnemies=true;
    	minRange=0;
    	maxRange=99;
-[AvAffecter] -----------------------------------------------------Set turns remaining gvar if player is NOT searth aligned --todo finish this
+[AvAffecter] -----------------------------------------------------Set turns remaining gvar if player is NOT searth aligned
 	ID=shana_increase_reckoning_then_cannon;
 	fReq=1-d:shana_gate_reckoning_playerisSearth;
     visibleMiss=false; visibleEvaluations=false;
@@ -891,6 +891,33 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
    	canSelectEnemies=true;
    	minRange=0;
    	maxRange=99;
+[AvAffecter] ID=shana_increase_reckoning_then_cannon; -----------------------------------------------set variables and trigger dialog node
+    actorValue=trigger;
+    magnitude=setGlobalVar_toActorID,shana_gate_reckoning_caster_gvar;
+    duration=-2;
+    chance=100;
+    affectGlobalAvAffecterInfo=false;
+[AvAffecterAoE] ID=shana_increase_reckoning_then_cannon;
+    cloneFrom=oneTile;
+    aoeCasterAsOrigin=true;
+[AvAffecter] ID=shana_increase_reckoning_then_cannon;
+    actorValue=trigger;
+    magnitude=setGlobalVar_toActorID,shana_gate_reckoning_target_gvar;
+    duration=-2;
+    chance=100;
+    affectGlobalAvAffecterInfo=false;
+[AvAffecterAoE] ID=shana_increase_reckoning_then_cannon;
+    cloneFrom=oneTile;
+    aoeCasterAsOrigin=false;
+[AvAffecter] ID=shana_increase_reckoning_then_cannon;
+    actorValue=task;
+    fReq=d:shana_gate_reckoning_check_cannonfx;
+    magnitude=talk,@Gshana_gate_reckoning_caster_gvar,shana_gate_reckoning_bark_handler,false,false;
+    duration=1;
+    chance=100;
+    affectGlobalAvAffecterInfo=false;
+[AvAffecterAoE] ID=shana_increase_reckoning_then_cannon;
+    cloneFrom=oneTile;
 [AvAffecter] -----------------------------------------------------cannon fx offset 2 squares up
 	ID=shana_increase_reckoning_then_cannon;
 	fReq=d:shana_gate_reckoning_check_cannonfx; --disable this for testing
@@ -973,6 +1000,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
 
 [AvAffecter] -----------------------------------------------------hp damage
 	ID=shana_increase_reckoning_then_cannon;
+	visibleMiss=false;
 	actorValue=HP;
 	harmful=true;
 	magnitude=d:magicDmg20Scale(70);

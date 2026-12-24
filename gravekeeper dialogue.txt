@@ -2006,8 +2006,25 @@ nextNodeID=shana_gravekeeper_magnus_intro_combat_start_immediate;
 
 [DialogNode] ID=shana_gravekeeper_magnus_intro_combat_start_immediate;
 specialEffect=setGlobalVar,shana_gravekeeper_magnus_already_triggered,1;
-specialEffect=enterCombat,@X26,@Y20,99,shana_gatemaster_boss_ari_gravekeeper_city_church_interior_; --todo change this if it behaves weird
+specialEffect=enterCombat,@X26,@Y20,99,shana_gatemaster_boss_ari_gravekeeper_city_church_interior_;
 
+--------------------------------------------------Gate:Reckoning Combat Barks
+[DialogNode] ID=shana_gate_reckoning_bark_handler;
+nextNodeID=shana_gate_reckoning_bark_generic;
+--nextNodeID_fReq=d:shana_gate_reckoning_check_othertargets;
+statements=this is a reference<cmd=advanceDialog=0.5>;
+
+[DialogNode] ID=shana_gate_reckoning_bark_generic;
+nextNodeID=shana_gate_reckoning_bark_generic2;
+--nextNodeID_fReq=d:shana_gate_reckoning_check_othertargets;
+animations=scared;
+statements=i feel my sins crawling down my back<cmd=advanceDialog=0.5>;
+speakerOverride=shana_gate_reckoning_target_gvar;
+
+[DialogNode] ID=shana_gate_reckoning_bark_generic2;
+animations=happy;
+statements=hahaha get dunked on<cmd=advanceDialog=0.5>;
+speakerOverride=shana_gate_reckoning_caster_gvar;
 
 --------------------------------------------------Blackmail Dialogue todo: arion maybe
 -----------------------------Inject dialogue into Admin Ovarr NPC (Blackmail Searth)

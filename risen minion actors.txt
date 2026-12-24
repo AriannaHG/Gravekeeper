@@ -1371,13 +1371,13 @@ ari_skeletonarcher_class_XP=0; ari_skeletonarcher_class_XP_stars=0;
 numRanksBought=ari_skeleton_archer_bone_shards=1;
 action8=ari_skeleton_archer_bone_shards;
 
-skill_Crossbow=1;
+skill_Aim=1;
 skill_Shield=1;
 
 sailor_XP_stars=0;
 warrior_XP_stars=0; 
 
-numRanksBought=skill_Crossbow=1; 
+numRanksBought=skill_Aim=1;
 numRanksBought=skill_Shield=1; 
 
 --ari_summoned_undead_AV=1;
@@ -2499,13 +2499,13 @@ numRanksBought=ari_skeleton_archer_bone_shards=1;
 action8=ari_skeleton_archer_bone_shards;
 supportAbilities=ari_summoned;
 
-skill_Crossbow=1;
+skill_Aim=1;
 skill_Shield=1;
 
 sailor_XP_stars=0;
 warrior_XP_stars=0; 
 
-numRanksBought=skill_Crossbow=1; 
+numRanksBought=skill_Aim=1;
 numRanksBought=skill_Shield=1; 
 
 --ari_summoned_undead_AV=1;
@@ -6858,13 +6858,13 @@ partSpritesThatTakePriorityOverClass=torso;
 
 supportAbilities=ari_enemy_resurrection_passive1;
 
-skill_Crossbow=3;
+skill_Aim=3;
 skill_Shield=1;
 
 sailor_XP_stars=0;
 warrior_XP_stars=0; 
 
-numRanksBought=skill_Crossbow=2; 
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1;
 
 ari_undead_enemy_AV=1;
@@ -6911,13 +6911,14 @@ partSpritesThatTakePriorityOverClass=torso;
 supportAbilities=ari_enemy_resurrection_passive1;
 supportAbilities=counterPush;
 
-skill_Crossbow=5;
+skill_Aim=5;
 skill_Shield=1;
+skill_Ruin=5;
 
 sailor_XP_stars=0;
 warrior_XP_stars=0;
 
-numRanksBought=skill_Crossbow=2;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1;
 
 ari_undead_enemy_AV=1;
@@ -6935,7 +6936,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
 
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
-
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 ----------------------------------------------------------------Skeleton Mage

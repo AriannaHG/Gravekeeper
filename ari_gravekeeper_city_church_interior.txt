@@ -1383,8 +1383,8 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=legs_heavyBoots; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=ranger_shoulderL; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0; 
-numRanksBought=skill_Crossbow=2; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; skill_Ruin=5; skill_Aim=5; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1398,6 +1398,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
  
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 [Actor]ID=summoned_undead_skeletonrifle_enemy_ari_gravekeeper_city_church_interior_1; name=Undead Skeleton;
@@ -1405,8 +1406,8 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=legs_heavyBoots; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=ranger_shoulderL; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0; 
-numRanksBought=skill_Crossbow=2; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; skill_Ruin=5; skill_Aim=5; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1420,6 +1421,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
  
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 [Actor]ID=summoned_undead_skeletonrifle_enemy_ari_gravekeeper_city_church_interior_3; name=Undead Skeleton;
@@ -1427,8 +1429,8 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=legs_heavyBoots; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=ranger_shoulderL; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0; 
-numRanksBought=skill_Crossbow=2; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; skill_Ruin=5; skill_Aim=5; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1442,6 +1444,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
  
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 [Actor]ID=ari_undead_abomination_enemy_ari_gravekeeper_city_church_interior_0; name=Hulking Abomination;
@@ -1671,8 +1674,8 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=legs_heavyBoots; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=ranger_shoulderL; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0; 
-numRanksBought=skill_Crossbow=2; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; skill_Ruin=5; skill_Aim=5; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1686,6 +1689,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
  
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 [Actor]ID=summoned_undead_skeletonrifle_enemy_ari_gravekeeper_city_church_interior_0; name=Undead Skeleton;
@@ -1693,8 +1697,8 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=legs_heavyBoots; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=ranger_shoulderL; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0; 
-numRanksBought=skill_Crossbow=2; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; skill_Ruin=5; skill_Aim=5; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1708,6 +1712,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
  
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 [Actor]ID=summoned_undead_skeletonrifle_enemy_ari_gravekeeper_city_church_interior_2; name=Undead Skeleton;
@@ -1715,8 +1720,8 @@ actorTypeID=summoned_undead_skeleton_enemy; sprite=; actorClass=ari_skeletonarch
  headSprite=ari_dadzioskeleton_head1; faceSprite=; legsSprite=legs_heavyBoots; armLSprite=dadzioskeleton_arm1; armRSprite=knight_arm; torsoSprite=dadzioskeleton_torso1; shoulderLSprite=ranger_shoulderL; shoulderRSprite=guardian_shoulder; backSprite=;
 partSpritesThatTakePriorityOverClass=torso; 
 
- supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0; 
-numRanksBought=skill_Crossbow=2; 
+ supportAbilities=ari_enemy_resurrection_passive1;  supportAbilities=counterPush;  supportAbilities=; HP=40; HPMax=40; TrueHPMax=40; skill_Shield=1; skill_Ruin=5; skill_Aim=5; Sai_heave=3; Sai_rope=3; Sai_swagger=2; sailor_XP_stars=0; warrior_XP_stars=0;
+numRanksBought=skill_Aim=2;
 numRanksBought=skill_Shield=1; 
 
 [ActorState]
@@ -1730,6 +1735,7 @@ style=; maxWeight=100000; maxVolume=99; canContainAnything=False; infiniteStock=
  
 
 [ActorItem] ID=rifle_scout; cSlot=0; containerID=0;
+[Item] ID=shana_trigger_rot; q=1; containedIn=0; cSlot=0;
 
 
 
