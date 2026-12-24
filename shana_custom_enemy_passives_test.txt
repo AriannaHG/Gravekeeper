@@ -658,7 +658,7 @@ XPCostFloorToNearest = 0;
 	chance=100;
     element=42002;
 	visibleMiss=false;
-	FXOnTile=viralShroud;
+--	FXOnTile=viralShroud;
 [AvAffecterAoE]
 	ID=shana_pulse_element_to_add_reckoning_stack; shape=7;
 	needsLoS=false;
