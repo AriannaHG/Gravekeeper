@@ -816,12 +816,23 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
     ID=shana_increase_reckoning_then_cannon;
     cloneFrom=oneTile;
 	aoeCasterAsOrigin=true; --required so the target is caster
+[AvAffecter] -----------------------------------------------------Set gvar for currently acting actor
+	ID=shana_increase_reckoning_then_cannon;
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_toActorID,shana_reckoning_currently_acting;
+    duration=1;
+    chance=100;
+[AvAffecterAoE]
+    ID=shana_increase_reckoning_then_cannon;
+    cloneFrom=oneTile;
+	aoeCasterAsOrigin=false;
 [AvAffecter] -----------------------------------------------------Damage Number Popup to show how many turns remaining if more than 1
     ID=shana_increase_reckoning_then_cannon;
 	fReq=d:shana_gate_reckoning_playerisNotSearth * d:shana_gate_reckoning_10orless + d:shana_gate_reckoning_playerisSearth * d:shana_gate_reckoning_4orless;
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=damageNumber,3,127,255,212,@Gshana_reckoning_display;
+    magnitude=damageNumber,3,127,255,212,@Gshana_reckoning_display,@Gshana_reckoning_currently_acting;
     duration=1;
     chance=100;
 [AvAffecterAoE]
@@ -832,7 +843,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
 	fReq=d:shana_gate_reckoning_playerisNotSearth * d:shana_gate_reckoning_10orless + d:shana_gate_reckoning_playerisSearth * d:shana_gate_reckoning_4orless;
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=damageNumber,3,160,180,185,in;
+    magnitude=damageNumber,3,160,180,185,in,@Gshana_reckoning_currently_acting;
     duration=1;
     chance=100;
 [AvAffecterAoE]
@@ -843,7 +854,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
 	fReq=d:shana_gate_reckoning_playerisNotSearth * d:shana_gate_reckoning_10orless + d:shana_gate_reckoning_playerisSearth * d:shana_gate_reckoning_4orless;
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=damageNumber,3,0,165,180,Reckoning;
+    magnitude=damageNumber,3,0,165,180,Reckoning,@Gshana_reckoning_currently_acting;
     duration=1;
     chance=100;
 [AvAffecterAoE]
@@ -854,7 +865,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
     fReq=d:shana_gate_reckoning_playerisNotSearth * d:shana_gate_reckoning_is11 + d:shana_gate_reckoning_playerisSearth * d:shana_gate_reckoning_is5;
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=damageNumber,3,127,255,212,imminent.;
+    magnitude=damageNumber,3,127,255,212,imminent.,@Gshana_reckoning_currently_acting;
     duration=1;
     chance=100;
 [AvAffecterAoE]
@@ -865,7 +876,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
     fReq=d:shana_gate_reckoning_playerisNotSearth * d:shana_gate_reckoning_is11 + d:shana_gate_reckoning_playerisSearth * d:shana_gate_reckoning_is5;
     visibleMiss=false; visibleEvaluations=false;
     actorValue=task;
-    magnitude=damageNumber,3,0,165,180,Reckoning;
+    magnitude=damageNumber,3,0,165,180,Reckoning,@Gshana_reckoning_currently_acting;
     duration=1;
     chance=100;
 [AvAffecterAoE]

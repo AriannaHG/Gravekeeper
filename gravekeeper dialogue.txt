@@ -2016,7 +2016,7 @@ statements=this is a reference<cmd=advanceDialog=0.5>;
 
 [DialogNode] ID=shana_gate_reckoning_bark_generic;
 nextNodeID=shana_gate_reckoning_bark_generic2;
---nextNodeID_fReq=d:shana_gate_reckoning_check_othertargets;
+nextNodeID_fReq=t:negate;
 animations=scared;
 statements=i feel my sins crawling down my back<cmd=advanceDialog=0.5>;
 speakerOverride=shana_gate_reckoning_target_gvar;
@@ -2024,7 +2024,7 @@ speakerOverride=shana_gate_reckoning_target_gvar;
 [DialogNode] ID=shana_gate_reckoning_bark_generic2;
 animations=happy;
 statements=hahaha get dunked on<cmd=advanceDialog=0.5>;
-speakerOverride=shana_gate_reckoning_caster_gvar;
+speakerOverride=shana_gate_reckoning_target_gvar;
 
 --------------------------------------------------Blackmail Dialogue todo: arion maybe
 -----------------------------Inject dialogue into Admin Ovarr NPC (Blackmail Searth)
