@@ -418,19 +418,84 @@ category=item; halfPage=true; rarity=2;
 title=Ruinglass;
 text=<itemBig=shana_concentrated_soulglass><title=Ruinglass><brAdj=>This valuable prism was left behind when the disgusting contents of a Birthing Coffin were subjected to the intense heat and pressure of its implosion. Slick to the touch, a ruinous light shines from within.;
 
-
+--partyItem:shana_fakecannontablet
 [ItemType] ID=shana_fakecannontablet;
-texture=shana_fake_icon_gate_cannon;
-name = Replica <color=Gold> 'Gate: Cannon' <color=><adjX=2>Tablet;
+texture=shana_fake_icon_gate_cannon_v2;
+name = Cannon Signet;
 weight=0; volume=0; value=9999;
-itemCategory=4;
-description = Inexplicable replica of an Ability Tablet. Cannot be socketed into gear, but can be used to cast  <color=Gold>Gate: Cannon<color=>  when worn as an accessory.;
-journalID=journal_actionTablet;
-action=gate_cannon;
-[ItemEffect]
-ID=shana_fakecannontablet; actorValue=gate_cannon; magnitude=1; duration=-1;
+itemCategory=6;
+description = Casts  <color=Gold>Gate: Cannon<color=>  using stored charge in lieu of the user's <icon=MP>. Gains charge when a day passes, something dies or combat ends. <textIf= It is fully charged.=gIs:shana_fakecannon_charge:100><textIfFinal==gIsMoreThan:shana_fakecannon_charge:99> Currently recharging (<math=g:shana_fakecannon_charge>/100).; --25% per won combat, 1% per combatant death and 3% per day.
+action=shana_fake_gate_cannon;
+journalID=journal_shana_fakecannontablet;
 
---Blackmail Book. Todo: implement the actual blackmail sequence
+[Action]
+ID=shana_fake_gate_cannon;
+    cloneFrom=gate_cannon;
+    mpCost=0;
+    fReq=gIs:shana_fakecannon_charge:100;
+    icon=shana_fake_icon_gate_cannon_v2;
+[AvAffecter]
+    ID=shana_fake_gate_cannon;
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar,shana_fakecannon_charge,0;
+    duration=1;
+    chance=100;
+[AvAffecterAoE]
+    ID=shana_fake_gate_cannon;
+    cloneFrom=oneTile;
+
+[JournalEntry]
+ID=journal_shana_fakecannontablet;
+category=item; halfPage=true; rarity=3;
+title=Cannon Signet;
+text=<itemBig=shana_fakecannontablet><title=Cannon Signet><brAdj=>This meticulously crafted sigil can be used to summon a gigantic cannon via Gate magic. It seems specifically designed to be usable by anyone, no matter their <icon=MP> capacity.;
+
+[FormulaGlobal] ID=shana_chargeplus3;
+formula=3 + g:shana_fakecannon_charge;
+
+[FormulaGlobal] ID=shana_chargeplus25;
+formula=25 + g:shana_fakecannon_charge;
+
+[FormulaGlobal] ID=shana_chargeplus1;
+formula=1 + g:shana_fakecannon_charge;
+
+[GlobalTriggerEffect] ID=tNewDay; fReq=partyItem:shana_fakecannontablet; effectID=setGlobalVar_math; sValue=shana_fakecannon_charge; sValue2=max:100:d:shana_chargeplus3; bValue1=False; bValue2=False; fValue=1; delay=0; xValue=0; yValue=0;
+
+[GlobalTriggerEffect] ID=tExitCombat; fReq=partyItem:shana_fakecannontablet; effectID=setGlobalVar_math; sValue=shana_fakecannon_charge; sValue2=max:100:d:shana_chargeplus25; bValue1=False; bValue2=False; fValue=1; delay=0; xValue=0; yValue=0;
+
+[AvAffecterAoE]
+    ID=shana_faketablet_combatantdeath_reaction;
+    cloneFrom=oneTile;
+
+[ActorValueReaction]
+ID=TrueHPMax; element=incapacitated;
+action=shana_faketablet_combatantdeath_reaction;
+
+[Action] ID=shana_faketablet_combatantdeath_reaction;
+    fReq=partyItem:shana_fakecannontablet;
+	special=usableWithoutACaster;
+	special=usableEvenWhenCantAct;
+	special=usableEvenWhenReacting;
+	special=usableEvenWhenYourTurn;
+	special=dontDelayOtherActions;
+[ActionAoE]
+	ID=shana_faketablet_combatantdeath_reaction;
+	cloneFrom=oneTile;
+[AvAffecter]
+    ID=shana_faketablet_combatantdeath_reaction;
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar_math,shana_fakecannon_charge,max:100:d:shana_chargeplus1;
+    duration=1;
+    chance=100;
+
+[AvAffecterAoE]
+    ID=shana_faketablet_combatantdeath_reaction;
+    cloneFrom=oneTile;
+
+
+--Blackmail Book.
 [ItemType]  name=Acceptance;
 description=A handwritten journal putting names and faces to a massacre. <textIf= Many people in high places would be interested in this.=1 - g:shana_blackmail_book_used><textIf= You've already sworn yourself to silence. Best not to get greedy.=g:shana_blackmail_book_used>;
 ID=shana_blackmail_book; sprite=869; value=0;
@@ -460,7 +525,7 @@ formula=is:1:d:shana_calc_blackmail_active_but_months_0;
 description=A sack that stores the dues you are owed. <textIf= It is currently inactive. (If you're seeing this in normal gameplay, please send a bug report!) =d:shana_blackmail_not_active><textIf= It is currently empty, but will not remain so.=d:shana_blackmail_active_but_months_0> Use to disgorge the <math=5000 * g:shana_blackmail_months_counter><icon=gp> within.;
 
 --<math=5000 * g:shana_blackmail_months_counter><icon=gp>
---<finalTextIf=asshole=1 - g:shana_blackmail_flag * g:shana_blackmail_months_counter>Use to disgorge the <math=5000 * g:shana_blackmail_months_counter><icon=gp> within.
+--<finalTextIf=hello=1 - g:shana_blackmail_flag * g:shana_blackmail_months_counter>Use to disgorge the <math=5000 * g:shana_blackmail_months_counter><icon=gp> within.
 
 ID=shana_blackmail_sack; sprite=736; value=9999;
 pR=p26;

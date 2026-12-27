@@ -7417,6 +7417,16 @@ action=shana_spawn_faketablet;
 [AvAffecterAoE]
 	ID=shana_spawn_faketablet;
 	cloneFrom=oneTile;
+[AvAffecter] --fully charge the fake tablet
+    ID=shana_spawn_faketablet;
+    visibleMiss=false; visibleEvaluations=false;
+    actorValue=task;
+    magnitude=setGlobalVar,shana_fakecannon_charge,100;
+    duration=1;
+    chance=100;
+[AvAffecterAoE]
+    ID=shana_spawn_faketablet;
+    cloneFrom=oneTile;
 
 
 [ActorTypeReaction]

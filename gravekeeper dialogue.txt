@@ -914,9 +914,10 @@ nextNodeID=shana_arianna_magnus_drowned_giveloot_6;
 
 [DialogNode] ID=shana_arianna_magnus_drowned_giveloot_6;
 animations=happy;
-statements=You have received the <itemBig_low=shana_fakecannontablet> Replica 'Gate:Cannon' Tablet!;
+statements=You have received the <itemBig_low=shana_fakecannontablet> Cannon Signet!;
 specialEffect=fx,longGoodAuraSound;
 specialEffect=giveItem,shana_fakecannontablet,1;
+specialEffect=setGlobalVar,shana_fakecannon_charge,100;
 nextNodeID=shana_arianna_magnus_drowned_giveloot_7;
 
 [DialogNode] ID=shana_arianna_magnus_drowned_giveloot_7;
