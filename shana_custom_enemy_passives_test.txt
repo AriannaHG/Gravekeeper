@@ -751,6 +751,8 @@ XPCostFloorToNearest = 0;
 [ActorValueReaction]
 ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; newID=shana_gate_reckoning_charging;
 
+[FormulaGlobal] ID=shana_caster_is_alive; --bruh
+formula=1-cIs:HP:0;
 
 -----------------------------------------Increase Reckoning then Cannon - the action that increases reckoning stacks on self, then checks if it's past a certain threshold. If it is, immediately blast the currently acting actor with gate:cannon. This should be an fReq, and it should check on 6/12 instead of 7/13.
 --Yes, it's jank. I had to do the multiple damage numbers because it seems that the system just eats spaces, sp I have to render one damage number per word. At least it has aura lmao. edit: It's possible to do with lua but I already implemented this before the script arrived and the separate lines really help with the aurafarming so leaving it asis
@@ -758,6 +760,7 @@ ID=shana_gate_reckoning_charging; actorValues=shana_gate_reckoning_charging; new
 	special=usableEvenWhenCantAct;
 	special=usableEvenWhenReacting;
 	special=usableEvenWhenYourTurn;
+	fReq=d:shana_caster_is_alive;
 [ActionAoE]
 	ID=shana_increase_reckoning_then_cannon;
   	shape=17;
@@ -1520,7 +1523,7 @@ ID=shana_heart_of_corruption; element=incapacitated; action=shana_heart_of_corru
 -----------------------------------------testing
 [ActorClass] name=Testing;
 ID=shana_testing;
-selectableClass=true;
+selectableClass=false;
 icon=classIcon_ranger2;
 journalID=journal_ranger2;
 

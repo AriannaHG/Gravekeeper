@@ -454,15 +454,18 @@ text=<itemBig=shana_fakecannontablet><title=Cannon Signet><brAdj=>This meticulou
 [FormulaGlobal] ID=shana_chargeplus3;
 formula=3 + g:shana_fakecannon_charge;
 
+[FormulaGlobal] ID=shana_chargeplus10;
+formula=10 + g:shana_fakecannon_charge;
+
 [FormulaGlobal] ID=shana_chargeplus25;
 formula=25 + g:shana_fakecannon_charge;
 
 [FormulaGlobal] ID=shana_chargeplus1;
 formula=1 + g:shana_fakecannon_charge;
 
-[GlobalTriggerEffect] ID=tNewDay; fReq=partyItem:shana_fakecannontablet; effectID=setGlobalVar_math; sValue=shana_fakecannon_charge; sValue2=max:100:d:shana_chargeplus3; bValue1=False; bValue2=False; fValue=1; delay=0; xValue=0; yValue=0;
+[GlobalTriggerEffect] ID=tNewDay; fReq=partyItem:shana_fakecannontablet; effectID=setGlobalVar_math; sValue=shana_fakecannon_charge; sValue2=max:100:d:shana_chargeplus1; bValue1=False; bValue2=False; fValue=1; delay=0; xValue=0; yValue=0;
 
-[GlobalTriggerEffect] ID=tExitCombat; fReq=partyItem:shana_fakecannontablet; effectID=setGlobalVar_math; sValue=shana_fakecannon_charge; sValue2=max:100:d:shana_chargeplus25; bValue1=False; bValue2=False; fValue=1; delay=0; xValue=0; yValue=0;
+[GlobalTriggerEffect] ID=tExitCombat; fReq=partyItem:shana_fakecannontablet; effectID=setGlobalVar_math; sValue=shana_fakecannon_charge; sValue2=max:100:d:shana_chargeplus10; bValue1=False; bValue2=False; fValue=1; delay=0; xValue=0; yValue=0;
 
 [AvAffecterAoE]
     ID=shana_faketablet_combatantdeath_reaction;
