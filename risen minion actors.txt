@@ -6815,7 +6815,7 @@ numRanksBought=skill_Shield=3;
 
 ari_undead_enemy_AV=1;
 
-HP=25; HPMax=25; TrueHPMax=25; 
+HP=25; HPMax=25; TrueHPMax=25;
 MP=5; MPMax=5; TrueMPMax=5;
 
 [ActorState]
@@ -7350,9 +7350,6 @@ text=<icon=classIcon_ari_gravekeeper><title=Snowball><brAdj=>    "There is no wa
 --todo: put the following into a book or something. The domesticated Bun is a distant cousin of the common Jefri, having taken a different evolutionary path without the selection pressure inherent to Eral's wilderness. They are gentle and intelligent creatures, yet lacking in self-preservation.<n>
 
 ----------------Gatemaster Magnus boss.
-
-
-
 [ActorType] ID=shana_gatemaster_boss;
 cloneFrom=human;
 playerUsable=false;
@@ -7457,26 +7454,84 @@ damageMultiplier=0.7; healMultiplier=1;
 	ID=drown;
 	cloneFrom=oneTile;
 
-
---todo:
---Classes: Gatemaster, Balancer, Tactician, Gatewarder
---Passives: Gate: Reckoning (uses gate:cannon every 13 or 7 player actions depending on if allied to searth), Pure Mind, Multiscale
---Actives: Hellfire, Gale, Ash, Stonefoot, Warmth, Masterstroke, Gate:Void
---Cosmetics: 11/14/7/15/3
---infinitely spawning reinforcements with weapons that have the goo socketed and stonefoot
---like the final battle vs takumi in fire emblem, but upside down and with pews as barriers
---Skeletal geologist?
-
---todo: Change icon to Magnus once everything is done
-
-----------------Abbess Sophia final boss. todo: actually implement and consider a custom sprite
-
+----------------Abbess Sophia final boss.
 [ActorType] ID=shana_abbess_boss;
-cloneFrom=human;
+name=Abbess Sophia;
+description=The self-proclaimed Abbess who unleashed the Creeping Death upon Old Barrow.;
+journalID=shana_journal_abbess_boss;
+playerUsable= false;
+canSpawnWithClass = false;
+randomSkinPaletteOnSpawn = true;
+
 disappearOnDeath=true;
 disappearOnDeath_dropItems=false;
-playerUsable=false;
-playerUnlockable=false;
+
+bodyStructure=human;
+humanoid = true;
+movementSpeed = 3;
+unarmedPower = 3;
+unarmedAction = ari_infectPunch_enemy;
+defaultValues=HP = 1000;
+defaultValues=HPMax = 1000;
+defaultValues=TrueHPMax = 1000;
+defaultValues=MP = 1000;
+defaultValues=MPMax = 1000;
+defaultValues=TrueMPMax = 1000;
+defaultValues=PhysAtk = 13;
+defaultValues=PhysDef = 5;
+defaultValues=PhysEva= 25;
+defaultValues=MagAtk = 2;
+defaultValues=MagDef = 5;
+defaultValues=MagEva= 25;
+defaultValues=skill_Ruin = 13;
+defaultValues=Acc = 1;
+defaultValues=moveDistance = 3;
+defaultValues=actTime = 30;
+
+--defaultValues=ari_undead_enemy_AV =1;
+
+defaultSupportAbilities=shana_hatredbeyondmeasure;
+defaultSupportAbilities=shana_heart_of_corruption;
+defaultSupportAbilities=shana_Todestrieb;
+
+fxSpeech = sfx_speech;
+fxOnPhysicalHPDmg = hitDust;
+fxOnDeath = hitDust_strong;
+fxOnDeath = humanDeath;
+
+defaultBodyPartSprites=legs=abbess_sophia_legs;
+defaultBodyPartSprites=armR=abbess_sophia_arms;
+defaultBodyPartSprites=armL=abbess_sophia_arms;
+defaultBodyPartSprites=shoulderR=abbess_sophia_shoulder;
+defaultBodyPartSprites=shoulderL=abbess_sophia_shoulder;
+defaultBodyPartSprites=head=abbess_sophia_head;
+defaultBodyPartSprites=eyes=abbess_sophia_face;
+defaultBodyPartSprites=torso=abbess_sophia_torso;
+
+armorPalette=pR;
+skinPalette=pG;
+clothPalette=pB;
+
+idleAnim = idle;
+walkAnim = walk;
+jumpAnim = walk;
+climbAnim = climb;
+painAnim = pain;
+chargeAnim = charge;
+castAnim = cast;
+dodgeAnim = dodge;
+sleepAnim = crouch;
+drownAnim = drowning;
+stunAnim = stunned;
+criticalAnim = crouch;
+deadAnim = die;
+
+aggressiveness=0.5; bravery=0.5; intelligence=1.0; honor=0.1;
+
+defaultDialogNode=;
+dialog_speechFont=scuri;
+randomNames=Abbess Sophia;
+
 journalID=shana_journal_abbess_boss;
 [JournalEntry]
 ID=shana_journal_abbess_boss;
@@ -7484,7 +7539,7 @@ category=creature; halfPage=false; rarity=4;
 title=Abbess Sophia;
 text=<icon=classIcon_ari_gravekeeper><title=Abbess Sophia><brAdj=>    "Everyone wears a mask, a duplicitous, ugly mask, a disgusting, performative mask that makes me want to vomit every time I see someone pretend to be a good person. When I unbind the Creeping Death, I shall be no more, but this is a small price to pay. Oh yes, this is a small price to pay for ugly, pointless trifles like love and friendship to be forgotten as they should be, people embracing their true, greedy, rotting selves, revealed as they feed, and feed, and feed on their so-called loved ones, unrestrained by the ugly lies they tell themselves. Oh, they still supposedly feel their pathetic emotions, they even make me feel them when I see through their eyes, but they're all lies, lies I can ensure they shall never tell again, even if I need to make them hurt like I did, to make sure they can never defy the natural way of things ever again. Never again!"<n>- Abbess Sophia;
 
-[ActorTypeReaction]
+[ActorTypeReaction] --note: hpbased resistance is covered by the hatred beyond measure ability
 ID=shana_abbess_boss;
 element=ruin;
 damageMultiplier=-1; healMultiplier=1;
@@ -7514,6 +7569,7 @@ actorValues=morale; actorValues=poison;
 actorValues=itchy; actorValues=decay;
 actorValues=sleep;
 damageMultiplier=0; healMultiplier=0;
+
 
 [ActorTypeReaction] --- Spawns the boss loot, dispels barriers and sets completion flag.
 ID=shana_abbess_boss;

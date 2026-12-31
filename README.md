@@ -18,11 +18,14 @@ Grimoires can strike a single target up to 4 tiles away, dealing damage based on
 - **New Class:** Gravekeeper
 - **New Weapon Type:** Grimoire
 - **New Status Effect:** *Rot* — take stacking damage that can spread. If the infected dies, raises a Zombie.
-- **New Status Effect:** *Ruptured Soul* — take damage whenever something dies.
+- **New Status Effect:** *Creeping Death* — take 2 stacks of Rot at the start of the turn, and 1 additional stack when reapplied while already present.
+- **New Status Effect:** *Ruptured Soul* — take 3 damage whenever something dies.
 - <details><summary>New Port City</summary> (Located at X 247, Y 373, south of Jascias, off the east coast.)</details>
-- **New Adventure Zones:** One suitable for a less experienced crew, one not so much.
-- **New Enemies**
-- **New Equipment**
+- **New Adventure Zones:** One suitable for a less experienced crew, and one not so much.
+- **New Enemies!**
+- **New Equipment!**
+- **New Quests!**
+- **A new ending.**
 
 ## Gravekeeper
 *A vile caster that summons forth legions of the undead.*
@@ -76,5 +79,8 @@ This mod alters the behavior of the vanilla Invisibility status effect such that
 - [**Darren Curtis**](https://www.darrencurtismusic.com/): for allowing use of the tracks *Prepare Thyself* and *Labyrinth of Lost Dreams*
 - [**Zippy**](https://www.youtube.com/@zippysound): for allowing use of the track *Schwarzwald*
 - [**Crow Shade**](https://itch.io/profile/crowshade): for allowing use of the track *Mental Vortex*
-- **Shanakor and Gab**: for providing great feedback on the *Horizon's Gate* Discord
-- **Paul and FileXX44**: for use of assets from Many Dependencies/Misc Weapons.
+- **Shanakor and Gab and Prominence**: for providing great feedback on the *Horizon's Gate* Discord
+- **Paul and FileXX44**: for use of assets from Many Dependencies/Misc Weapons
+- **Nuura**: For very kindly making Abbess Sophia's spritesheet and saving untold hours of spriting agony as a result
+- **Wave**: For contributing a few dialogue lines for Aino of [*Black Mage*](https://steamcommunity.com/sharedfiles/filedetails/?id=3541793033) fame
+- **Neku**: For contributing a few dialogue lines for [*The Merry Mermaid's*](https://steamcommunity.com/sharedfiles/filedetails/?id=3602878292) crew
